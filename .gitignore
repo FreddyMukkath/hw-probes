@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.log
+# s1probe --save output (contains the phone IMEI): never commit
+out/
