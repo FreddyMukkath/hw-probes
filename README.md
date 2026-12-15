@@ -1,5 +1,7 @@
 # hw-probes: small read-only hardware probes
 
+[![checks](https://github.com/FreddyMukkath/hw-probes/actions/workflows/checks.yml/badge.svg)](https://github.com/FreddyMukkath/hw-probes/actions/workflows/checks.yml)
+
 Tools I use to look at old devices before deciding whether to change anything. Each one only sends a fixed
 list of read-only commands and refuses anything else, or refuses a device that isn't the expected one.
 Python 3, Linux.
